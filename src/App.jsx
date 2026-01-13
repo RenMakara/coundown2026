@@ -22,7 +22,7 @@ const App = () => {
   const [isLoaded, setIsLoaded] = useState(false);
 
   // Target: January 1, 2026
-  const targetDate = useMemo(() => new Date('2026-01-01T00:00:00'), []);
+  const targetDate = useMemo(() => new Date('2027-01-01T00:00:00'), []);
 
   useEffect(() => {
     setIsLoaded(true);
